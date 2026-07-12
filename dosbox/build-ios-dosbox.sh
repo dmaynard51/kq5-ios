@@ -329,6 +329,8 @@ if [ -f "$AD" ] && ! grep -q "dpAudioInterruption" "$AD"; then
   python3 - "$AD" <<'PYEOF'
 import sys
 p=sys.argv[1]; s=open(p).read()
+s=s.replace("setCategory: AVAudioSessionCategoryPlayback\n\t\terror: &setCategoryErr];",
+            "setCategory: AVAudioSessionCategoryPlayback\n\t\twithOptions: AVAudioSessionCategoryOptionMixWithOthers\n\t\terror: &setCategoryErr];")
 s=s.replace("    [[DPSettings shared] loadDefaults];\n    dospad_resume();",
             "    [[DPSettings shared] loadDefaults];\n    dospad_resume();\n    [[AVAudioSession sharedInstance] setActive:YES error:nil];")
 anchor="\t[[AVAudioSession sharedInstance]\n\t\tsetActive: YES\n\t\terror: &activationErr];"
