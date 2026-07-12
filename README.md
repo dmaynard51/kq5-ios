@@ -13,7 +13,17 @@ GPLv2), cloned and patched at build time, plus **your own** copy of King's Quest
 
 ## 📸 Screenshots
 
-_Coming soon — KQ5 on iPhone with the point-and-click touch controls._
+King's Quest V running in DOSBox on an iPhone, with the point-and-click touch controls:
+
+<p align="center">
+  <img src="screenshots/kq5-2.png" width="480" alt="Exploring the forest" />
+</p>
+
+<p align="center">
+  <img src="screenshots/kq5-1.png" width="300" alt="King's Quest V" />
+  &nbsp;&nbsp;
+  <img src="screenshots/kq5-3.png" width="300" alt="King's Quest V" />
+</p>
 
 ## 🚀 Install (on a Mac)
 
